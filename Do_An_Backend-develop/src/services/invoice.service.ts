@@ -132,9 +132,6 @@ export class InvoiceService {
             });
         }
 
-        console.log('visitServices', visitServices);
-        console.log('prescriptions', prescriptions[0].medicineUsages[0]);
-
         // Transform visit services
         const transformedVisitServices = visitServices.map((service: any) => ({
             id: service.id,
